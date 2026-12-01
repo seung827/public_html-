@@ -161,22 +161,24 @@
               <span class="card-tag">과제 3</span>
               <span class="card-date">2026.11</span>
             </div>
-            <h3 class="card-title">AI 스마트워크 최종 텀프로젝트</h3>
+            <h3 class="card-title">쿠팡 FC 인력 운영 및 SLA 위험 분석</h3>
             <p class="card-desc">
-              한 학기 동안 학습한 다양한 생성형 AI 도구와 자동화 기법을 종합하여 실무 문제를 해결하는 텀프로젝트 결과물입니다.
+              5개 물류센터의 인력 운영과 SLA 하락 위험을 분석하고 개선 방안을 제안한 기말 프로젝트입니다.
             </p>
             <div class="card-meta">
               <div class="meta-row">
                 <span class="meta-label">사용 AI 도구:</span>
-                <span class="meta-value">종합 생성형 AI 도구군</span>
+                <span class="meta-value">ChatGPT, Python</span>
               </div>
               <div class="meta-row">
                 <span class="meta-label">제작 과정 &amp; 프롬프트:</span>
-                <span class="meta-value">실제 과제 진행 후 세부 프로세스 및 프롬프트 기록 예정</span>
+                <span class="meta-value">분석 계획 → 데이터 분석 → 보고서 → eBook 및 Motion Effect 제작</span>
               </div>
             </div>
             <div class="card-actions">
-              <span class="btn-disabled" title="실제 제출 파일 업로드 전 단계입니다.">자료 준비 중</span>
+              <a class="btn btn-primary" href="./final-project/ebook/index.html">eBook 보기</a>
+              <a class="btn btn-secondary" href="./final-project/motion.html">Motion Effect</a>
+              <a class="btn btn-secondary" href="./final-project/ebook/report.pdf" download>분석보고서 다운로드</a>
             </div>
           </article>
         </div>
@@ -253,6 +255,9 @@
   </footer>
 
   <script src="./js/main.js"></script>
+<audio id="site-bgm" src="./final-project/ebook/bgm.wav" loop preload="none"></audio>
+<button id="site-music" type="button" aria-pressed="false" style="position:fixed;right:20px;bottom:20px;z-index:9999;background:#183653;color:white;border:0;border-radius:30px;padding:14px 20px;box-shadow:0 4px 16px #0003;cursor:pointer;font:inherit">♫ 배경음악 재생</button>
+<script>(()=>{const a=document.getElementById('site-bgm'),b=document.getElementById('site-music');a.volume=.25;b.addEventListener('click',async()=>{if(a.paused){try{await a.play();b.textContent='♫ 배경음악 정지';b.setAttribute('aria-pressed','true')}catch(e){alert('음악 파일을 확인해 주세요.')}}else{a.pause();b.textContent='♫ 배경음악 재생';b.setAttribute('aria-pressed','false')}})})();</script>
 </body>
 </html>
 
